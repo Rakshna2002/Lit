@@ -1,0 +1,6 @@
+PyQt5>=5.15,<6
+numpy>=2,<3
+Pillow>=11,<13
+winrt-Windows.Media.Control==4!10.0.28000.3231
+winrt-Windows.Foundation==4!10.0.28000.3231
+winrt-Windows.Storage.Streams==4!10.0.28000.3231

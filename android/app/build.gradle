@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'app.auraline.android'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'app.auraline.android'
+        minSdk 29
+        targetSdk 34
+        versionCode 1
+        versionName '0.1.0'
+    }
+}
